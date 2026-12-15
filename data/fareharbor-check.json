@@ -1,0 +1,313 @@
+{
+ "checked": "2026-12-16",
+ "start": "2026-10-15",
+ "end": "2026-12-15",
+ "rows": [
+  {
+   "date": "2026-10-15",
+   "g_count": 1,
+   "g_value": 140,
+   "status": "exact",
+   "fh_bookings": "385766133 or 385778881",
+   "fh_value": 140,
+   "note": "Two NZ$140 online bookings that day"
+  },
+  {
+   "date": "2026-10-16",
+   "g_count": 1,
+   "g_value": 180,
+   "status": "value",
+   "fh_bookings": "385866010",
+   "fh_value": 410,
+   "note": "The only online booking that day: NZ$410, made on the website, customer answered \"Google\". GA4 sent NZ$180, so Google under-reports this one by NZ$230."
+  },
+  {
+   "date": "2026-10-17",
+   "g_count": 2,
+   "g_value": 1800,
+   "status": "exact",
+   "fh_bookings": "386011730 + 386112103",
+   "fh_value": 1800,
+   "note": "NZ$1,080 + NZ$720"
+  },
+  {
+   "date": "2026-10-21",
+   "g_count": 2,
+   "g_value": 620,
+   "status": "exact",
+   "fh_bookings": "386895899 + 386950276",
+   "fh_value": 620,
+   "note": "NZ$550 + NZ$70"
+  },
+  {
+   "date": "2026-10-22",
+   "g_count": 1,
+   "g_value": 90,
+   "status": "exact",
+   "fh_bookings": "387074514 or 387098064",
+   "fh_value": 90,
+   "note": "Two NZ$90 online bookings that day"
+  },
+  {
+   "date": "2026-10-23",
+   "g_count": 2,
+   "g_value": 380,
+   "status": "exact",
+   "fh_bookings": "387233771 + 387280180",
+   "fh_value": 380,
+   "note": "NZ$140 + NZ$240"
+  },
+  {
+   "date": "2026-10-28",
+   "g_count": 1,
+   "g_value": 140,
+   "status": "exact",
+   "fh_bookings": "One of 4 at NZ$140",
+   "fh_value": 140,
+   "note": "388119115, 388137587, 388152822, 388162009"
+  },
+  {
+   "date": "2026-11-02",
+   "g_count": 1,
+   "g_value": 140,
+   "status": "exact",
+   "fh_bookings": "389153492",
+   "fh_value": 140,
+   "note": ""
+  },
+  {
+   "date": "2026-11-03",
+   "g_count": 1,
+   "g_value": 140,
+   "status": "exact",
+   "fh_bookings": "389500441",
+   "fh_value": 140,
+   "note": ""
+  },
+  {
+   "date": "2026-11-13",
+   "g_count": 3,
+   "g_value": 715,
+   "status": "exact",
+   "fh_bookings": "391154891 + 391164116 + 391202689",
+   "fh_value": 715,
+   "note": "NZ$225 + NZ$70 + NZ$420"
+  },
+  {
+   "date": "2026-11-15",
+   "g_count": 1,
+   "g_value": 140,
+   "status": "exact",
+   "fh_bookings": "391530206",
+   "fh_value": 140,
+   "note": ""
+  },
+  {
+   "date": "2026-11-16",
+   "g_count": 2,
+   "g_value": 280,
+   "status": "exact",
+   "fh_bookings": "391650758 + 391667565",
+   "fh_value": 280,
+   "note": "NZ$140 + NZ$140"
+  },
+  {
+   "date": "2026-11-17",
+   "g_count": 1,
+   "g_value": 140,
+   "status": "exact",
+   "fh_bookings": "391815551 or 391832337",
+   "fh_value": 140,
+   "note": "Two NZ$140 online bookings that day"
+  },
+  {
+   "date": "2026-11-18",
+   "g_count": 1,
+   "g_value": 140,
+   "status": "exact",
+   "fh_bookings": "One of 4 at NZ$140",
+   "fh_value": 140,
+   "note": "391916047, 391934680, 391965041, 391980259"
+  },
+  {
+   "date": "2026-11-19",
+   "g_count": 1,
+   "g_value": 252.52,
+   "status": "value",
+   "fh_bookings": "392128437",
+   "fh_value": 240,
+   "note": "Real NZ$240 booking. GA4 sent 5.2% more than the booking total"
+  },
+  {
+   "date": "2026-11-20",
+   "g_count": 3,
+   "g_value": 384.04,
+   "status": "value",
+   "fh_bookings": "392212167 + a NZ$180 + a NZ$140",
+   "fh_value": 365,
+   "note": "NZ$45 + NZ$180 (392247188 or 392276890) + NZ$140 (392248848 or 392256612). GA4 value 5.2% high"
+  },
+  {
+   "date": "2026-11-21",
+   "g_count": 1,
+   "g_value": 147.3,
+   "status": "value",
+   "fh_bookings": "392413547 or 392433140",
+   "fh_value": 140,
+   "note": "NZ$140 booking. GA4 value 5.2% high"
+  },
+  {
+   "date": "2026-11-23",
+   "g_count": 1,
+   "g_value": 378.78,
+   "status": "value",
+   "fh_bookings": "392783596",
+   "fh_value": 360,
+   "note": "NZ$360 booking. GA4 value 5.2% high"
+  },
+  {
+   "date": "2026-11-25",
+   "g_count": 1,
+   "g_value": 126.26,
+   "status": "value",
+   "fh_bookings": "393109278",
+   "fh_value": 120,
+   "note": "NZ$120 booking. GA4 value 5.2% high"
+  },
+  {
+   "date": "2026-11-27",
+   "g_count": 2,
+   "g_value": 841.74,
+   "status": "value",
+   "fh_bookings": "393365797 + 393414874",
+   "fh_value": 800,
+   "note": "NZ$450 + NZ$350. GA4 value 5.2% high"
+  },
+  {
+   "date": "2026-11-28",
+   "g_count": 2,
+   "g_value": 399.82,
+   "status": "value",
+   "fh_bookings": "393584764 + 393616951",
+   "fh_value": 380,
+   "note": "NZ$140 + NZ$240. GA4 value 5.2% high"
+  },
+  {
+   "date": "2026-11-29",
+   "g_count": 2,
+   "g_value": 294.6,
+   "status": "value",
+   "fh_bookings": "393712615 + 393781148",
+   "fh_value": 280,
+   "note": "NZ$140 + NZ$140. GA4 value 5.2% high"
+  },
+  {
+   "date": "2026-11-30",
+   "g_count": 2,
+   "g_value": 294.6,
+   "status": "value",
+   "fh_bookings": "Two of 5 at NZ$140",
+   "fh_value": 280,
+   "note": "393868094, 393907584, 393908402, 393912372, 393948005. GA4 value 5.2% high"
+  },
+  {
+   "date": "2026-12-01",
+   "g_count": 3,
+   "g_value": 768.08,
+   "status": "value",
+   "fh_bookings": "394081273 + 394120670 + 394123255",
+   "fh_value": 730,
+   "note": "NZ$140 + NZ$140 + NZ$450. GA4 value 5.2% high"
+  },
+  {
+   "date": "2026-12-02",
+   "g_count": 0.81,
+   "g_value": 178.34,
+   "status": "partial",
+   "fh_bookings": "394305154",
+   "fh_value": 210,
+   "note": "NZ$210 booking. Google gave the ads 81% of the credit (the customer also came through another channel), and GA4 value was 5.2% high"
+  },
+  {
+   "date": "2026-12-04",
+   "g_count": 4,
+   "g_value": 478,
+   "status": "exact",
+   "fh_bookings": "394534936 + two NZ$140 + a NZ$90",
+   "fh_value": 478,
+   "note": "NZ$108 + NZ$140 + NZ$140 + NZ$90. Several same-priced bookings that day: 394558307 or 394572736 (NZ$90); two of 394588370, 394610637, 394633100 (NZ$140)"
+  },
+  {
+   "date": "2026-12-06",
+   "g_count": 1,
+   "g_value": 140,
+   "status": "exact",
+   "fh_bookings": "395016045 or 395022888",
+   "fh_value": 140,
+   "note": "Two NZ$140 online bookings that day"
+  },
+  {
+   "date": "2026-12-08",
+   "g_count": 2,
+   "g_value": 620,
+   "status": "exact",
+   "fh_bookings": "395314687 + 395379009",
+   "fh_value": 620,
+   "note": "NZ$450 + NZ$170"
+  },
+  {
+   "date": "2026-12-09",
+   "g_count": 1,
+   "g_value": 140,
+   "status": "exact",
+   "fh_bookings": "395461963",
+   "fh_value": 140,
+   "note": ""
+  },
+  {
+   "date": "2026-12-10",
+   "g_count": 1,
+   "g_value": 140,
+   "status": "exact",
+   "fh_bookings": "One of 3 at NZ$140",
+   "fh_value": 140,
+   "note": "395649491, 395677937, 395687253"
+  },
+  {
+   "date": "2026-12-11",
+   "g_count": 1,
+   "g_value": 270,
+   "status": "exact",
+   "fh_bookings": "395777183",
+   "fh_value": 270,
+   "note": ""
+  },
+  {
+   "date": "2026-12-12",
+   "g_count": 1,
+   "g_value": 200,
+   "status": "exact",
+   "fh_bookings": "396025723",
+   "fh_value": 200,
+   "note": ""
+  },
+  {
+   "date": "2026-12-13",
+   "g_count": 2,
+   "g_value": 230,
+   "status": "exact",
+   "fh_bookings": "A NZ$90 + a NZ$140",
+   "fh_value": 230,
+   "note": "396054703 or 396168759 (NZ$90) + 396222062 or 396233755 (NZ$140)"
+  },
+  {
+   "date": "2026-12-15",
+   "g_count": 1,
+   "g_value": 140,
+   "status": "exact",
+   "fh_bookings": "One of 3 at NZ$140",
+   "fh_value": 140,
+   "note": "396489563, 396568105, 396572860"
+  }
+ ]
+}

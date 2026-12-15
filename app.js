@@ -103,3 +103,25 @@ fetch("data/google-daily.json", { cache: "no-store" }).then(r => r.json()).then(
   const m = location.hash.match(/range=(\w+)/);
   render(m ? m[1] : "last7");
 });
+
+// Google Ads vs FareHarbor booking check (snapshot, re-run on request)
+fetch("data/fareharbor-check.json", { cache: "no-store" }).then(r => r.json()).then(fh => {
+  const short = d => new Date(d + "T00:00:00").toLocaleDateString("en-NZ", { weekday: "short", day: "numeric", month: "short" });
+  const presets = [["fh7", "Last 7 days", addDays(fh.end, -6)], ["fh30", "Last 30 days", addDays(fh.end, -29)], ["fhall", "Since ads went live", fh.start]];
+  const badge = { exact: ["Matched", "exact"], value: ["Real booking, value differs", "value"], partial: ["Real booking, part credit", "partial"] };
+  const wrap = $("#fh-presets");
+  presets.forEach(([id, label]) => { const b = document.createElement("button"); b.textContent = label; b.dataset.id = id; b.onclick = () => show(id); wrap.appendChild(b); });
+  function show(id) {
+    const [, , from] = presets.find(p => p[0] === id);
+    wrap.querySelectorAll("button").forEach(b => b.classList.toggle("is-active", b.dataset.id === id));
+    const rows = fh.rows.filter(r => r.date >= from && r.date <= fh.end).slice().reverse();
+    const n = rows.reduce((a, r) => a + r.g_count, 0), gv = rows.reduce((a, r) => a + r.g_value, 0), fv = rows.reduce((a, r) => a + r.fh_value, 0);
+    const off = rows.filter(r => r.status !== "exact").length;
+    $("#fh-summary").innerHTML = rows.length
+      ? `<b>${int(n)} Google Ads bookings</b> from ${fmtDate(from)} to ${fmtDate(fh.end)}, <b>all matched to real FareHarbor online bookings</b>. Google value ${nzd(gv)}, FareHarbor value ${nzd(fv)}.` + (off ? ` ${off} day${off > 1 ? "s" : ""} had a value difference (see Result).` : "")
+      : `No Google Ads bookings from ${fmtDate(from)} to ${fmtDate(fh.end)}.`;
+    $("#fh-table tbody").innerHTML = rows.map(r => `<tr><td>${short(r.date)}</td><td class="num">${r.g_count % 1 ? r.g_count.toFixed(2) : r.g_count}</td><td class="num">${nzd(r.g_value, r.g_value % 1 ? 2 : 0)}</td><td class="num">${nzd(r.fh_value)}</td><td><span class="badge badge--${badge[r.status][1]}">${badge[r.status][0]}</span></td><td>${r.fh_bookings}</td><td class="fineprint-cell">${r.note}</td></tr>`).join("") || `<tr><td colspan="7">No Google Ads bookings in this period.</td></tr>`;
+  }
+  $("#fh-fine").textContent = `Checked ${fmtDate(fh.checked)} for bookings made ${fmtDate(fh.start)} to ${fmtDate(fh.end)}. Google Ads purchases by the day the booking was made, matched to FareHarbor online bookings made the same day. Where several same-priced bookings exist on a day, the match confirms a real booking exists, not which customer. Days with no Google Ads bookings are not listed. Not updated automatically; re-run on request.`;
+  show("fh7");
+});

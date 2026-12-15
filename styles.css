@@ -72,3 +72,9 @@ h1,h2{margin:0;letter-spacing:-.02em}h2{font-size:clamp(24px,3.2vw,34px)}
 .row-camp td{font-weight:700;background:var(--soft)}.indent{padding-left:28px!important}
 .recon{margin-top:16px}.recon summary{cursor:pointer;font-weight:600;color:var(--blue)}
 @media(max-width:600px){.gauge{grid-template-columns:1fr}.gauge__bench{text-align:left;border-left:0;border-top:1px solid var(--line);padding:12px 0 0}}
+
+.fh-toggle{margin-top:20px}
+.badge{display:inline-block;font-size:13px;font-weight:600;border-radius:999px;padding:3px 10px;white-space:nowrap}
+.badge--exact{background:#e3f5ea;color:var(--good)}.badge--value{background:#fff3d6;color:#7a5200}.badge--partial{background:#e8eefa;color:var(--blue)}
+#fh-table td:nth-child(6){font-variant-numeric:tabular-nums}
+#fh-table td:first-child{white-space:nowrap}
