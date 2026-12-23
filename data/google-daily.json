@@ -4,8 +4,8 @@
  "currency": "NZD",
  "time_zone": "Pacific/Auckland",
  "start": "2026-10-15",
- "end": "2026-12-22",
- "generated": "2026-12-22T19:12:41+00:00",
+ "end": "2026-12-23",
+ "generated": "2026-12-23T18:56:55+00:00",
  "bookings_action": "Explore Marlborough - GA4 (web) purchase",
  "rows": [
   {
@@ -1447,6 +1447,17 @@
    "cost": 0.0,
    "bookings": 0.0,
    "value": 0.0,
+   "other_conv": 0.0
+  },
+  {
+   "date": "2026-12-23",
+   "campaign": "Explore Marlborough \u2013 Search \u2013 Biking Tours // LIDM #1",
+   "ad_group": "Self-Guided \u2013 Core",
+   "impr": 54,
+   "clicks": 7,
+   "cost": 9.9,
+   "bookings": 1.0,
+   "value": 252.52,
    "other_conv": 0.0
   }
  ]
