@@ -8,6 +8,8 @@ on:
   schedule:
     - cron: "7 12-16 * * *"
   workflow_dispatch:
+  push:
+    branches: [main]
 
 permissions:
   contents: write
@@ -42,3 +44,24 @@ jobs:
           git commit -m "Daily data refresh $(TZ=Pacific/Auckland date +%Y-%m-%d)"
           git pull --rebase origin main
           git push origin HEAD:main
+
+  # The login protected copy. Skipped with a warning until the four secrets are added (see README).
+  cloudflare:
+    needs: refresh
+    runs-on: ubuntu-latest
+    permissions:
+      contents: read
+    steps:
+      - uses: actions/checkout@v5
+        with:
+          ref: main
+      - uses: actions/setup-node@v5
+        with:
+          node-version: 22
+      - name: Publish to Cloudflare Pages
+        env:
+          CLOUDFLARE_ACCOUNT_ID: ${{ secrets.CLOUDFLARE_ACCOUNT_ID }}
+          CLOUDFLARE_API_TOKEN: ${{ secrets.CLOUDFLARE_API_TOKEN }}
+          REPORT_USER: ${{ secrets.REPORT_USER }}
+          REPORT_PASSWORD: ${{ secrets.REPORT_PASSWORD }}
+        run: bash scripts/publish-cloudflare.sh explore-marlborough-report
