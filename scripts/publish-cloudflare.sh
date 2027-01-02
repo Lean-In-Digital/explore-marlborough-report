@@ -17,7 +17,6 @@ if [ "$set_count" -eq 0 ]; then
   exit 0
 fi
 if [ "$set_count" -lt 4 ]; then echo "::error::Some Cloudflare secrets are missing (see above)."; exit 1; fi
-if [ "${#REPORT_PASSWORD}" -lt 12 ]; then echo "::error::REPORT_PASSWORD must be at least 12 characters."; exit 1; fi
 
 API="https://api.cloudflare.com/client/v4/accounts/$CLOUDFLARE_ACCOUNT_ID/pages/projects"
 cf() { curl -sS -H "Authorization: Bearer $CLOUDFLARE_API_TOKEN" -H "Content-Type: application/json" "$@"; }

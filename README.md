@@ -17,6 +17,6 @@ The report is published to Cloudflare Pages behind one shared username and passw
 Repo secrets (Settings, Secrets and variables, Actions):
 
 - `CLOUDFLARE_ACCOUNT_ID` and `CLOUDFLARE_API_TOKEN` (token permission: Account, Cloudflare Pages, Edit)
-- `REPORT_USER` and `REPORT_PASSWORD` (at least 12 characters, different for every client)
+- `REPORT_USER` and `REPORT_PASSWORD` (use a long one, different for every client)
 
 To change the password, update `REPORT_PASSWORD` and run the workflow. Everyone is signed out and needs the new one.
