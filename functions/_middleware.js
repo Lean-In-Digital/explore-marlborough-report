@@ -2,7 +2,9 @@
 // the figures in data/ and the images are only sent to someone who has signed in.
 // The username and password come from Cloudflare secrets (set by scripts/publish-cloudflare.sh),
 // never from this repo. If they are missing, nothing is served.
-const REPORT = { name: "Explore Marlborough", logo: "/assets/em-logo-light.webp", icon: "/assets/em-icon.jpg" };
+const REPORT = { name: "Explore Marlborough", logo: "/assets/em-logo-light.webp", icon: "/assets/em-icon.jpg",
+  // Shown when a login is wrong.
+  help: 'Need a login or a password reset? Email <a href="mailto:hello@leanindigital.com?subject=Explore%20Marlborough%20report%20login">hello@leanindigital.com</a>.' };
 
 const COOKIE = "__Host-report";
 const DAYS = 30;
@@ -62,7 +64,9 @@ input{display:block;width:100%;margin-top:6px;padding:11px 12px;border:1px solid
 button{width:100%;padding:13px;border:0;border-radius:8px;background:#2256cb;color:#fff;font:inherit;font-size:16px;font-weight:700;cursor:pointer}
 button:hover{background:#1a46ab}
 input:focus-visible,button:focus-visible{outline:3px solid #a9bdec;outline-offset:2px}
-.error{color:#b4232c;font-weight:600}
+.error{color:#b4232c;font-weight:600;margin-bottom:6px}
+.help{color:#374151}
+.help a{color:#1a46ab}
 </style>
 </head>
 <body>
@@ -71,6 +75,7 @@ input:focus-visible,button:focus-visible{outline:3px solid #a9bdec;outline-offse
 <form method="post">
 <h1>Ads report</h1>
 <p${error ? ' class="error" role="alert"' : ""}>${error || "Sign in to view your report."}</p>
+${status === 401 && error ? `<p class="help">${REPORT.help}</p>` : ""}
 <label>Username<input name="username" autocomplete="username" autocapitalize="none" spellcheck="false" required autofocus></label>
 <label>Password<input name="password" type="password" autocomplete="current-password" required></label>
 <button type="submit">Sign in</button>
